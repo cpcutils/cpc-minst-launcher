@@ -19,6 +19,8 @@ It is a **launcher**, not an installer. It reads and writes the MInstAll profile
 ## Features
 
 - **Groups, not folders** — create, rename, reorder, sort or hide groups. An item belongs to a group because the profile says so, not because of where the file sits on disk.
+- **Virtual folders and drag & drop** — collect related items in collapsible virtual folders; drag items to reorder them inside a group or move them to another group; drop files, shortcuts or whole folders from Explorer onto the list and they become items (a folder becomes a virtual folder; nothing is copied — an item points at the file where it is).
+- **No plugins** — there are no plugins to download, install or configure: everything the launcher does is in the single executable, and the whole list is one `.ini` profile.
 - **Type to find** — typing narrows the list immediately, without pressing Enter; matching is accent-insensitive (`lemezkep` finds Lemezkép); Backspace widens it again; groups collapse to the matches.
 - **Ctrl+Q — the Beacon** — quick search over your tool list, virtual folders and the Windows Start menu at once. Ranked results, localized names with English aliases (`szamitogep` and `computer` both find Számítógép-kezelés), monogram search (`tc` → Total Commander, `hds` → Hard Disk Sentinel), a built-in calculator (Enter copies the result), `>` command mode with 251 built-in templates plus your own `commands.txt`, paths, Settings pages and built-in tools (`cmd`, `regedit`, `windows update` …), network adapters with IP/MAC, and it learns from use (`usage.dat`).
 - **Profiles** — load, duplicate, rename, delete, import and export; switch with the top bar or `Ctrl+P`. Plain `.ini` files in the MInstAll format: one stick, two benches, two PE images.
@@ -26,7 +28,8 @@ It is a **launcher**, not an installer. It reads and writes the MInstAll profile
 - **Icons and shortcuts** — icon from the program itself, the icon library (`iconapp.dll`) or a file you pick; desktop and Start-menu shortcuts are generated and removed with the item.
 - **Safe editing** — every save writes a timestamped backup first; if the backup cannot be written, nothing is saved and you are told why; the last ten backups are kept.
 - **Keyboard first** — F10 runs, F2 edits, F3 opens the side bar, Del removes, the arrow keys move an item inside its group.
-- **Command line** — profile path, `--patch`, `--size`, `--filter`, `--lang`, `--autorun` / `/autorun`.
+- **Command line** — profile path, `--patch`, `--size`, `--filter`, `--lang`, `--autorun` / `/autorun`, `--startup`.
+- **Start with Windows** — the **With Windows** setting starts the launcher hidden in the tray with the system (a per-user Run entry); in WinPE the setting is disabled and marked as not applicable.
 - **Small** — one portable exe (about 1.3 MB), settings next to it, 12 interface languages.
 
 ## Screenshots
