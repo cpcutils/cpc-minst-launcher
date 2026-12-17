@@ -1,0 +1,10 @@
+# Changelog
+
+All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
+
+## [1.0.8.43] — 2026-12-16
+
+- **Ctrl+Q — the Beacon:** quick search over the tool list, virtual folders and the Windows Start menu, with calculator, command mode, paths and Settings pages. The Settings switch is now labelled *Start menu in quick search (Beacon)*; help updated.
+- **About:** the licence ID is shown on the licence card and click-to-copy — quote it when you open an issue on GitHub.
+- The window caption shows the licence tag (PRO / Unlicensed); the top bar badge was removed.
+- `third-party-licenses.txt` is included in the release package.
