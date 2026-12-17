@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.44] — 2026-12-17
+
+- Help: the Purpose chapter now describes both ways to reach a tool - the grouped list and the Beacon (Ctrl+Q) - and states that the launcher is not a plugin platform: everything is in the single executable.
+
 ## [1.0.8.43] — 2026-12-16
 
 - **Ctrl+Q — the Beacon:** quick search over the tool list, virtual folders and the Windows Start menu, with calculator, command mode, paths and Settings pages. The Settings switch is now labelled *Start menu in quick search (Beacon)*; help updated.
