@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.46] — 2026-12-18
+
+- Quick search: learned ranking now also lifts word-start matches one band when used often; brackets and punctuation count as word boundaries.
+
 ## [1.0.8.45] — 2026-12-18
 
 - Help: packaged help uses the new CPC Utils footer.
