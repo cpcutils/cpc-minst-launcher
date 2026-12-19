@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.48] — 2026-12-19
+
+- Nevjegy: kettospontok + kozos ertekoszlop igazitas
+
 ## [1.0.8.47] — 2026-12-19
 
 - Nevjegy: GitHub oldal + GitHub Issues + Licenc es kapcsolat sorok
