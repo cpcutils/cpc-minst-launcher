@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.57] — 2026-12-21
+
+- Shipped default profile (profiles\default.ini) in the package: first start loads it automatically, no manual profile needed. Profile rename Title sync (new_profile templates). Auto-restart after activation.
+
 ## [1.0.8.56] — 2026-12-21
 
 - Profile rename: Title sync also for new_profile N templates (Title=new_profile). Verified by GUI automation: F7 -> name -> Enter renames the file and the Title in the profiles folder next to the exe.
