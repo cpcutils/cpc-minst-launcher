@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.53] — 2026-12-21
+
+- Licence window: PRO adds automatic updates and technical support (stale splash text removed). New empty profile can be created when no profile is loaded (profiles folder next to the exe).
+
 ## [1.0.8.52] — 2026-12-20
 
 - Update package: the extractor exe now carries the CPC MInst Launcher icon.
