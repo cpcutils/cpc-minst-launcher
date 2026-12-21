@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.56] — 2026-12-21
+
+- Profile rename: Title sync also for new_profile N templates (Title=new_profile). Verified by GUI automation: F7 -> name -> Enter renames the file and the Title in the profiles folder next to the exe.
+
 ## [1.0.8.55] — 2026-12-21
 
 - Profile rename keeps the [CPCMInst] Title in sync (new empty profile shows the new name). Licence: automatic restart after successful activation/renewal so the UI switches to PRO. Licence window text fix.
