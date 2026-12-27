@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.63] — 2026-12-27
+
+- Launcher review fixes L1-L31
+
 ## [1.0.8.60] — 2026-12-21
 
 - Activation and renewal restart fix: the restarted instance now waits for the old process to exit (PID-based), so the PRO window starts reliably.
