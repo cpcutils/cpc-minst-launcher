@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.64] — 2026-12-28
+
+- Installer (Setup) package on the software portals; the portable version stays available from cpcutils.com
+
 ## [1.0.8.63] — 2026-12-27
 
 - Launcher review fixes L1-L31
