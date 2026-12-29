@@ -2,6 +2,10 @@
 
 All notable changes to CPC MInst Launcher. Every published build is listed on [cpcutils.com/changelog](https://cpcutils.com/changelog).
 
+## [1.0.8.69] — 2026-12-29
+
+- Fixed accented character input in the Edit item dialog and UTF-8 caret handling (arrows, Backspace, Delete) in all edit fields.
+
 ## [1.0.8.64] — 2026-12-28
 
 - Installer (Setup) package on the software portals; the portable version stays available from cpcutils.com
